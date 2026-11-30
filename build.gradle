@@ -5,7 +5,7 @@ buildscript {
     // the separate plexus-xml artifact, so without it cyclonedxBom fails with
     // NoClassDefFoundError: XmlPullParserException. plexus-xml 3.x is the plexus-utils 4 /
     // Maven 3 line (4.x targets Maven 4).
-    classpath 'org.codehaus.plexus:plexus-xml:4.2.0'
+    classpath 'org.codehaus.plexus:plexus-xml:4.2.1'
   }
 }
 
@@ -17,7 +17,7 @@ plugins {
   id 'jacoco'
   id 'maven-publish'
   id 'com.github.ben-manes.versions' version '0.67.0'
-  id 'org.cyclonedx.bom' version '3.6.0'
+  id 'org.cyclonedx.bom' version '3.6.1'
   id 'com.gorylenko.gradle-git-properties' version '4.0.1'
   id 'io.gatling.gradle' version '3.16.0'
 }
@@ -122,7 +122,7 @@ dependencies {
 
   // Security: pin transitive tomcat-embed-core to patched version (CVE-2026-41293, -43512, et al.)
   // Brought in transitively via spring-boot-starter-web; >=11.0.0-M1,<11.0.22 are vulnerable
-  implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.27'
+  implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.29'
 
   // --- Gatling performance tests: JMS bridge to Azure Service Bus ---
   // Gatling has its own compile classpath. Keep the Redis seeder's dependencies explicit;
