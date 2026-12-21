@@ -5,7 +5,7 @@ buildscript {
     // the separate plexus-xml artifact, so without it cyclonedxBom fails with
     // NoClassDefFoundError: XmlPullParserException. plexus-xml 3.x is the plexus-utils 4 /
     // Maven 3 line (4.x targets Maven 4).
-    classpath 'org.codehaus.plexus:plexus-xml:4.2.1'
+    classpath 'org.codehaus.plexus:plexus-xml:4.2.2'
   }
 }
 
