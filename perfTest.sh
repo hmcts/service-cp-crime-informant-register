@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ── Auth mode ─────────────────────────────────────────────────────────────────
-# Entra ID (DEV/STE):  export ASB_NAMESPACE=sbdevccm01.servicebus.windows.net
+# Entra ID (DEV/STE):  export ASB_NAMESPACE=asb-dev-ccp-01.servicebus.windows.net
 #                      az login   # DefaultAzureCredential picks this up
 #                      ./perfTest.sh
 #
