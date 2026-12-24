@@ -42,7 +42,7 @@ import org.slf4j.LoggerFactory;
  * <pre>
  *   az login   # or set AZURE_CLIENT_ID / AZURE_TENANT_ID / AZURE_CLIENT_SECRET
  *   ./gradlew gatlingRun --simulation=uk.gov.hmcts.cp.simulation.CapacitySimulation \
- *     -Dgatling.asbNamespace=sbdevccm01.servicebus.windows.net \
+ *     -Dgatling.asbNamespace=asb-dev-ccp-01.servicebus.windows.net \
  *     -Dgatling.wiremockUrl=http://zwiremock:8080 \
  *     -Dgatling.actuatorUrl=http://service:8082
  * </pre>
