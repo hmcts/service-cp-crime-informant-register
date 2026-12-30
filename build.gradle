@@ -19,7 +19,7 @@ plugins {
   id 'com.github.ben-manes.versions' version '0.67.0'
   id 'org.cyclonedx.bom' version '3.6.1'
   id 'com.gorylenko.gradle-git-properties' version '4.0.2'
-  id 'io.gatling.gradle' version '3.16.1'
+  id 'io.gatling.gradle' version '3.17.0'
 }
 
 group = 'uk.gov.hmcts.cp'
@@ -113,7 +113,7 @@ dependencies {
   // this service runs on, and the resulting version fight is the kind that surfaces as a mystery at
   // runtime rather than as a failed resolution. Not managed by any BOM on this build, so the
   // version is declared here for dependabot to track.
-  testImplementation 'org.wiremock:wiremock-standalone:3.13.2'
+  testImplementation 'org.wiremock:wiremock-standalone:3.13.3'
 
   // Draft-07 validator for the dual-validation contract corpus (research §9).
   // testImplementation ONLY — it must never reach the runtime classpath. Not managed by any BOM on
