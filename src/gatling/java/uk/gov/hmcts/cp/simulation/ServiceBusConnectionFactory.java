@@ -21,7 +21,7 @@ import org.slf4j.LoggerFactory;
  * <p>Two auth modes, selected by system properties. An explicit namespace takes precedence over
  * a connection string:
  * <ul>
- *   <li><b>Entra ID (DEV / STE):</b> {@code -Dgatling.asbNamespace=sbdevccm01.servicebus.windows.net}
+ *   <li><b>Entra ID (DEV / STE):</b> {@code -Dgatling.asbNamespace=asb-dev-ccp-01.servicebus.windows.net}
  *       — uses {@link ServiceBusJmsConnectionFactory} with {@code DefaultAzureCredential} (CBS
  *       token auth over AMQP). Requires {@code az login} or a service principal environment.
  *   <li><b>SAS / emulator (local):</b> {@code -Dgatling.connectionString=Endpoint=sb://...}, or
